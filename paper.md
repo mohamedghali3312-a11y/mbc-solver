@@ -42,6 +42,6 @@ Finding roots and real quadratic factors of ill-conditioned or high-multiplicity
 
 # Acknowledgements
 
-The author acknowledges the open-source scientific Python ecosystem (`NumPy`, `Numba`, `JAX`, and `pytest`) and the open science infrastructure provided by HAL (`hal-05860758`) and Zenodo (`10.5281/zenodo.24827339`).
+The author acknowledges the open-source scientific Python ecosystem (`NumPy`, `Numba`, `JAX`, and `pytest`) and the open science infrastructure provided by HAL (`hal-05860758`) and Zenodo (`10.5281/zenodo.24827339`). The author also acknowledges the use of a generative AI assistant (Google Gemini) for assistance in software refactoring, vectorization, test suite structuring, and English manuscript formatting; all mathematical derivations, algorithmic concepts, and final code validations were conceived and verified by the author.
 
 # References
