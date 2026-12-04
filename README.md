@@ -2,9 +2,13 @@
 
 **Regularized Macro-Block Quadratic Annealing for Certified Real & Complex Polynomial Factorization**
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![Software DOI](https://zenodo.org)](https://doi.org)
+[![Preprint DOI](https://zenodo.org)](https://doi.org)
 [![ORCID](https://shields.io)](https://orcid.org)
 [![Open In Colab](https://google.com)](https://google.com)
+
+- **Theoretical Paper (Full Mathematical Proofs & Theorems 1–7):** [Zenodo Preprint DOI 10.5281/zenodo.24845839](https://doi.org)
+- **Software Archive (`mbc-solver` v1.0.0):** [Zenodo Software DOI 10.5281/zenodo.24827339](https://doi.org)
 
 ## Overview
 
@@ -26,7 +30,7 @@ Clone the repository and run the automated test suite:
 ```bash
 git clone https://github.com
 cd mbc-solver
-pip install numpy pytest
+pip install -r requirements.txt
 pytest -v
 ```
 
@@ -46,6 +50,7 @@ print("Quadratic blocks [S_j, P_j]:\n", blocks)
 
 ## Citation
 
-If you use this software in your research, please cite:
+If you use this software or the underlying theory in your research, please cite:
 
-> Mohamed Ghali, *MBC-Annealing v7 (`mbc-solver`): Certified Real and Complex Polynomial Factorization via Regularized Macro-Block Quadratic Annealing*, Zenodo DOI: `10.5281/zenodo.24827339`, 2026.
+> Mohamed Ghali, *Factorisation Réelle & Complexe des Polynômes par Blocs Quadratiques Régularisés (MBC-Annealing v7)*, Zenodo Preprint DOI: `10.5281/zenodo.24845839`, 2026.  
+> Mohamed Ghali, *mbc-solver (v1.0.0)*, Zenodo Software DOI: `10.5281/zenodo.24827339`, 2026.
