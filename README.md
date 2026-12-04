@@ -3,7 +3,6 @@
 **Regularized Macro-Block Quadratic Annealing for Certified Real & Complex Polynomial Factorization**
 
 [![DOI](https://zenodo.org)](https://doi.org)
-[![HAL](https://shields.io)](https://hal.science)
 [![ORCID](https://shields.io)](https://orcid.org)
 [![Open In Colab](https://google.com)](https://google.com)
 
@@ -49,4 +48,4 @@ print("Quadratic blocks [S_j, P_j]:\n", blocks)
 
 If you use this software in your research, please cite:
 
-> Mohamed Ghali, *MBC-Annealing v7 (`mbc-solver`): Certified Real and Complex Polynomial Factorization via Regularized Macro-Block Quadratic Annealing*, Zenodo DOI: `10.5281/zenodo.24827339` / HAL: `hal-05860758`, 2026.
+> Mohamed Ghali, *MBC-Annealing v7 (`mbc-solver`): Certified Real and Complex Polynomial Factorization via Regularized Macro-Block Quadratic Annealing*, Zenodo DOI: `10.5281/zenodo.24827339`, 2026.
