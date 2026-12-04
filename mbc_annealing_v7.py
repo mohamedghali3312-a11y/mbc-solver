@@ -166,7 +166,7 @@ def _solve_block_step(j, blocks, E, Qj, alpha, eps_r, mu_t, rel_err):
     gamma_j = (alpha / (1e-4 + abs(np.linalg.det(Jj)))) * np.tanh(rel_err ** 2)
     g_phi, H_pos = repulsion_grad_hess_pos(j, blocks, eps_r)
     A_star = Jj.T @ Jj + gamma_j * H_pos + mu_t * np.eye(2)
-    return np.linalg.solve(A_star, -(Jj.T @ Rj) - gamma_j * g_phi)
+    return np.linalg.solve(A_star, (Jj.T @ Rj) - gamma_j * g_phi)
 
 
 def mbc_annealing_v7(P_coeffs, max_iter=1500, tol=1e-13, fft_threshold=64, enable_deflation=True):
