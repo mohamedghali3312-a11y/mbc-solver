@@ -9,11 +9,11 @@ tags:
   - digital signal processing
 authors:
   - name: Mohamed Ghali
-  -  orcid: 0009-0006-3364-5341
+    orcid: 0009-0006-3364-5341
     affiliation: 1
 affiliations:
- - name: Independent Researcher, France
-   index: 1
+  - name: Independent Researcher, France
+    index: 1
 date: 04 December 2026
 bibliography: references.bib
 ---
@@ -42,6 +42,6 @@ Finding roots and real quadratic factors of ill-conditioned or high-multiplicity
 
 # Acknowledgements
 
-The author acknowledges the open-source scientific Python ecosystem (`NumPy`, `Numba`, `JAX`, and `pytest`) and the open science infrastructure provided by HAL (`hal-05860758`) and Zenodo.
+The author acknowledges the open-source scientific Python ecosystem (`NumPy`, `Numba`, `JAX`, and `pytest`) and the open science infrastructure provided by HAL (`hal-05860758`) and Zenodo (`10.5281/zenodo.24827339`).
 
 # References
