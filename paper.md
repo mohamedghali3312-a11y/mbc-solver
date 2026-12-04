@@ -9,6 +9,7 @@ tags:
   - digital signal processing
 authors:
   - name: Mohamed Ghali
+  -  orcid: 0009-0006-3364-5341
     affiliation: 1
 affiliations:
  - name: Independent Researcher, France
