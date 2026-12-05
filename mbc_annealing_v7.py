@@ -316,3 +316,8 @@ def mbc_annealing_v7(P_coeffs, max_iter=1500, tol=1e-13, fft_threshold=64, enabl
                     keep.append(active[j])
             active = np.array(keep) if len(keep) > 0 else np.empty((0, 2), dtype=float)
 
+    blocks = np.vstack([locked, active]) if len(locked) > 0 else active
+    blocks[:, 0] *= rho
+    blocks[:, 1] *= rho ** 2
+    back_err = np.linalg.norm(P_orig - poly_mul_all_direct(blocks)) / np.linalg.norm(P_orig)
+    return blocks, back_err, t + 1, is_odd
